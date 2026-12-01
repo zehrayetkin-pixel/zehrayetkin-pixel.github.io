@@ -15,8 +15,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ## 🧱 CMP2003 Labs
 
-| Lab | Topic | What I built | Code |
-|:---:|-------|--------------|:----:|
+
 
 | 2 | Functions & Arrays |I created C++ functions to work with arrays and perform different operations. | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab02-functions-arrays) |
 | 3 | Complexity Analysis | I compared algorithms with different time complexities and analyzed their efficiency. | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab03-complexity-analysis) |
@@ -52,5 +51,4 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ## 💡 My favorite lab
 
-*Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
 My favorite lab was Lab 5, Linked List. At first, I had some difficulty understanding how pointers and nodes work together, especially when deleting or inserting elements. I made some mistakes while writing the code, but finding and fixing them helped me understand the topic better. I also enjoyed learning the differences between arrays and linked lists. It was interesting to see how we could add or remove elements without shifting all the other elements. Even though this lab was a little challenging for me, I enjoyed working on it and felt more comfortable using pointers in C++ after completing it.
